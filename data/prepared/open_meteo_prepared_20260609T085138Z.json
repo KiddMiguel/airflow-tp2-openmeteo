@@ -1,0 +1,54 @@
+{
+  "prepared_at": "2026-06-09T08:51:38Z",
+  "source_raw_file": "/opt/airflow/data/raw/open_meteo_raw_20260609T085129Z.json",
+  "selected_fields": [
+    "city",
+    "requested_latitude",
+    "requested_longitude",
+    "weather_time",
+    "temperature_2m",
+    "temperature_unit",
+    "relative_humidity_2m",
+    "relative_humidity_unit",
+    "wind_speed_10m",
+    "wind_speed_unit"
+  ],
+  "rows": [
+    {
+      "city": "Paris",
+      "requested_latitude": 48.8566,
+      "requested_longitude": 2.3522,
+      "weather_time": "2026-06-09T10:45",
+      "temperature_2m": 15.1,
+      "temperature_unit": "°C",
+      "relative_humidity_2m": 58,
+      "relative_humidity_unit": "%",
+      "wind_speed_10m": 13.7,
+      "wind_speed_unit": "km/h"
+    },
+    {
+      "city": "Lyon",
+      "requested_latitude": 45.764,
+      "requested_longitude": 4.8357,
+      "weather_time": "2026-06-09T10:45",
+      "temperature_2m": 17.4,
+      "temperature_unit": "°C",
+      "relative_humidity_2m": 64,
+      "relative_humidity_unit": "%",
+      "wind_speed_10m": 11.2,
+      "wind_speed_unit": "km/h"
+    },
+    {
+      "city": "Marseille",
+      "requested_latitude": 43.2965,
+      "requested_longitude": 5.3698,
+      "weather_time": "2026-06-09T10:45",
+      "temperature_2m": 25.0,
+      "temperature_unit": "°C",
+      "relative_humidity_2m": 49,
+      "relative_humidity_unit": "%",
+      "wind_speed_10m": 19.7,
+      "wind_speed_unit": "km/h"
+    }
+  ]
+}

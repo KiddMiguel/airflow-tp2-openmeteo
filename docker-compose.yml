@@ -1,7 +1,7 @@
 services:
   airflow:
     image: ${AIRFLOW_IMAGE}
-    container_name: airflow_tp
+    container_name: airflow-openmeteo
     ports:
       - "8080:8080"
     volumes:
@@ -12,7 +12,8 @@ services:
     environment:
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: sqlite:////opt/airflow/data/airflow.db
-      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS: "${AIRFLOW_ADMIN_USER}:${AIRFLOW_ADMIN_PASSWORD}"
+      _AIRFLOW_WWW_USER_USERNAME: ${AIRFLOW_ADMIN_USER}
+      _AIRFLOW_WWW_USER_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD}
       WEATHER_API_RETRIES: ${WEATHER_API_RETRIES}
       WEATHER_API_RETRY_DELAY_SECONDS: ${WEATHER_API_RETRY_DELAY_SECONDS}
       OPEN_METEO_BASE_URL: ${OPEN_METEO_BASE_URL}

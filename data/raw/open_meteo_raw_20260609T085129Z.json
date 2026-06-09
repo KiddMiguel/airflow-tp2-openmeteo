@@ -1,0 +1,96 @@
+{
+  "fetched_at": "2026-06-09T08:51:29Z",
+  "source": "open-meteo",
+  "cities": [
+    {
+      "city": "Paris",
+      "requested_coordinates": {
+        "latitude": 48.8566,
+        "longitude": 2.3522
+      },
+      "api_response": {
+        "latitude": 48.86,
+        "longitude": 2.3599997,
+        "generationtime_ms": 0.06830692291259766,
+        "utc_offset_seconds": 7200,
+        "timezone": "Europe/Paris",
+        "timezone_abbreviation": "GMT+2",
+        "elevation": 36.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h"
+        },
+        "current": {
+          "time": "2026-06-09T10:45",
+          "interval": 900,
+          "temperature_2m": 15.1,
+          "relative_humidity_2m": 58,
+          "wind_speed_10m": 13.7
+        }
+      }
+    },
+    {
+      "city": "Lyon",
+      "requested_coordinates": {
+        "latitude": 45.764,
+        "longitude": 4.8357
+      },
+      "api_response": {
+        "latitude": 45.760002,
+        "longitude": 4.8399997,
+        "generationtime_ms": 0.09584426879882812,
+        "utc_offset_seconds": 7200,
+        "timezone": "Europe/Paris",
+        "timezone_abbreviation": "GMT+2",
+        "elevation": 184.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h"
+        },
+        "current": {
+          "time": "2026-06-09T10:45",
+          "interval": 900,
+          "temperature_2m": 17.4,
+          "relative_humidity_2m": 64,
+          "wind_speed_10m": 11.2
+        }
+      }
+    },
+    {
+      "city": "Marseille",
+      "requested_coordinates": {
+        "latitude": 43.2965,
+        "longitude": 5.3698
+      },
+      "api_response": {
+        "latitude": 43.3,
+        "longitude": 5.369999,
+        "generationtime_ms": 0.059604644775390625,
+        "utc_offset_seconds": 7200,
+        "timezone": "Europe/Paris",
+        "timezone_abbreviation": "GMT+2",
+        "elevation": 6.0,
+        "current_units": {
+          "time": "iso8601",
+          "interval": "seconds",
+          "temperature_2m": "°C",
+          "relative_humidity_2m": "%",
+          "wind_speed_10m": "km/h"
+        },
+        "current": {
+          "time": "2026-06-09T10:45",
+          "interval": 900,
+          "temperature_2m": 25.0,
+          "relative_humidity_2m": 49,
+          "wind_speed_10m": 19.7
+        }
+      }
+    }
+  ]
+}
